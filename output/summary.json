@@ -1,0 +1,18 @@
+{
+  "input_video": "cdr_test_dataset\\generated\\test_video.mp4",
+  "output_video": "output\\sanitized_video.mp4",
+  "detections_log": "output\\detections.json",
+  "mute_segments": [
+    {
+      "start": 6.0,
+      "end": 7.373,
+      "reason": "timed-transcript-word",
+      "matches": [
+        "fuck"
+      ],
+      "text": "fuck you asshole"
+    }
+  ],
+  "average_frame_latency_ms": 7.66,
+  "effective_processing_fps": 130.49
+}

@@ -1,0 +1,28 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: gateway
+    metrics_path: /prometheus
+    static_configs:
+      - targets: ["backend:8000"]
+
+  - job_name: ingestion
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["ingestion:8100"]
+
+  - job_name: detection
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["detection:8200"]
+
+  - job_name: disarm
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["disarm:8300"]
+
+  - job_name: reconstruction
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["reconstruction:8400"]

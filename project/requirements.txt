@@ -1,0 +1,9 @@
+opencv-python==4.10.0.84
+numpy==2.2.6
+gTTS==2.5.4
+pydub==0.25.1
+imageio-ffmpeg==0.6.0
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+easyocr==1.7.2
+ultralytics==8.3.172

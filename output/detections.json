@@ -1,0 +1,1970 @@
+{
+  "audio": {
+    "mute_segments": [
+      {
+        "start": 6.0,
+        "end": 7.373,
+        "reason": "timed-transcript-word",
+        "matches": [
+          "fuck"
+        ],
+        "text": "fuck you asshole"
+      }
+    ],
+    "labels": {
+      "transcript_1": [
+        {
+          "text": "fuck you asshole",
+          "label": "abusive",
+          "start": 6,
+          "end": 10
+        }
+      ]
+    }
+  },
+  "frame_72": {
+    "timestamp": 3.0,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          354,
+          290,
+          502,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_73": {
+    "timestamp": 3.042,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          356,
+          290,
+          504,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_74": {
+    "timestamp": 3.083,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          358,
+          290,
+          506,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_75": {
+    "timestamp": 3.125,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          360,
+          290,
+          508,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_76": {
+    "timestamp": 3.167,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          364,
+          290,
+          510,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_77": {
+    "timestamp": 3.208,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          366,
+          290,
+          512,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_78": {
+    "timestamp": 3.25,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          368,
+          290,
+          514,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_79": {
+    "timestamp": 3.292,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          370,
+          290,
+          518,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_80": {
+    "timestamp": 3.333,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          372,
+          290,
+          520,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_81": {
+    "timestamp": 3.375,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          374,
+          290,
+          522,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_82": {
+    "timestamp": 3.417,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          376,
+          290,
+          524,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_83": {
+    "timestamp": 3.458,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          380,
+          290,
+          526,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_84": {
+    "timestamp": 3.5,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          382,
+          290,
+          528,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_85": {
+    "timestamp": 3.542,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          384,
+          290,
+          530,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_86": {
+    "timestamp": 3.583,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          386,
+          290,
+          534,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_87": {
+    "timestamp": 3.625,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          388,
+          290,
+          536,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_88": {
+    "timestamp": 3.667,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          390,
+          290,
+          538,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_89": {
+    "timestamp": 3.708,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          392,
+          290,
+          540,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_90": {
+    "timestamp": 3.75,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          396,
+          290,
+          542,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_91": {
+    "timestamp": 3.792,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          398,
+          290,
+          544,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_92": {
+    "timestamp": 3.833,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          400,
+          290,
+          546,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_93": {
+    "timestamp": 3.875,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          402,
+          290,
+          550,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_94": {
+    "timestamp": 3.917,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          404,
+          290,
+          552,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_95": {
+    "timestamp": 3.958,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          406,
+          290,
+          554,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_96": {
+    "timestamp": 4.0,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          410,
+          290,
+          556,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_97": {
+    "timestamp": 4.042,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          412,
+          290,
+          558,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_98": {
+    "timestamp": 4.083,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          414,
+          290,
+          560,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_99": {
+    "timestamp": 4.125,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          416,
+          290,
+          562,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_100": {
+    "timestamp": 4.167,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          418,
+          290,
+          566,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_101": {
+    "timestamp": 4.208,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          420,
+          290,
+          568,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_102": {
+    "timestamp": 4.25,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          422,
+          290,
+          570,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_103": {
+    "timestamp": 4.292,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          426,
+          290,
+          572,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_104": {
+    "timestamp": 4.333,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          428,
+          290,
+          574,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_105": {
+    "timestamp": 4.375,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          430,
+          290,
+          576,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_106": {
+    "timestamp": 4.417,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          432,
+          290,
+          578,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_107": {
+    "timestamp": 4.458,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          434,
+          290,
+          582,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_108": {
+    "timestamp": 4.5,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          436,
+          290,
+          584,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_109": {
+    "timestamp": 4.542,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          438,
+          290,
+          586,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_110": {
+    "timestamp": 4.583,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          442,
+          290,
+          589,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_111": {
+    "timestamp": 4.625,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          444,
+          290,
+          591,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_112": {
+    "timestamp": 4.667,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          446,
+          290,
+          592,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_113": {
+    "timestamp": 4.708,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          448,
+          290,
+          594,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_114": {
+    "timestamp": 4.75,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          450,
+          290,
+          598,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_115": {
+    "timestamp": 4.792,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          452,
+          290,
+          600,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_116": {
+    "timestamp": 4.833,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          454,
+          290,
+          602,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_117": {
+    "timestamp": 4.875,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          458,
+          290,
+          604,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_118": {
+    "timestamp": 4.917,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          460,
+          290,
+          606,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_119": {
+    "timestamp": 4.958,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          462,
+          290,
+          608,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_120": {
+    "timestamp": 5.0,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          464,
+          290,
+          612,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_121": {
+    "timestamp": 5.042,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          466,
+          290,
+          614,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_122": {
+    "timestamp": 5.083,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          468,
+          290,
+          616,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_123": {
+    "timestamp": 5.125,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          470,
+          290,
+          618,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_124": {
+    "timestamp": 5.167,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          474,
+          290,
+          620,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_125": {
+    "timestamp": 5.208,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          476,
+          290,
+          622,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_126": {
+    "timestamp": 5.25,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          478,
+          290,
+          624,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_127": {
+    "timestamp": 5.292,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          480,
+          290,
+          628,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_128": {
+    "timestamp": 5.333,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          482,
+          290,
+          630,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_129": {
+    "timestamp": 5.375,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          484,
+          290,
+          632,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_130": {
+    "timestamp": 5.417,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          486,
+          290,
+          634,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_131": {
+    "timestamp": 5.458,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          490,
+          290,
+          636,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_132": {
+    "timestamp": 5.5,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          492,
+          290,
+          638,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_133": {
+    "timestamp": 5.542,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          494,
+          290,
+          640,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_134": {
+    "timestamp": 5.583,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          496,
+          290,
+          644,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_135": {
+    "timestamp": 5.625,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          498,
+          290,
+          646,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_136": {
+    "timestamp": 5.667,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          500,
+          290,
+          648,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_137": {
+    "timestamp": 5.708,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          502,
+          290,
+          650,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_138": {
+    "timestamp": 5.75,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          506,
+          290,
+          652,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_139": {
+    "timestamp": 5.792,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          508,
+          290,
+          654,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_140": {
+    "timestamp": 5.833,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          510,
+          290,
+          656,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_141": {
+    "timestamp": 5.875,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          512,
+          290,
+          660,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_142": {
+    "timestamp": 5.917,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          514,
+          290,
+          662,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_143": {
+    "timestamp": 5.958,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          516,
+          290,
+          664,
+          336
+        ]
+      }
+    ]
+  },
+  "frame_144": {
+    "timestamp": 6.0,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          520,
+          290,
+          666,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_145": {
+    "timestamp": 6.042,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          522,
+          290,
+          668,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_146": {
+    "timestamp": 6.083,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          524,
+          290,
+          670,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_147": {
+    "timestamp": 6.125,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          526,
+          290,
+          672,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_148": {
+    "timestamp": 6.167,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          528,
+          290,
+          676,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_149": {
+    "timestamp": 6.208,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          530,
+          290,
+          678,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_150": {
+    "timestamp": 6.25,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          532,
+          290,
+          680,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_151": {
+    "timestamp": 6.292,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          536,
+          290,
+          682,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_152": {
+    "timestamp": 6.333,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          538,
+          290,
+          684,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_153": {
+    "timestamp": 6.375,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          540,
+          290,
+          686,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_154": {
+    "timestamp": 6.417,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          542,
+          290,
+          688,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_155": {
+    "timestamp": 6.458,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          544,
+          290,
+          692,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_156": {
+    "timestamp": 6.5,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          546,
+          290,
+          694,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_157": {
+    "timestamp": 6.542,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          548,
+          290,
+          696,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_158": {
+    "timestamp": 6.583,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          552,
+          290,
+          698,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_159": {
+    "timestamp": 6.625,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          554,
+          290,
+          700,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_160": {
+    "timestamp": 6.667,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          556,
+          290,
+          702,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_161": {
+    "timestamp": 6.708,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          558,
+          290,
+          704,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_162": {
+    "timestamp": 6.75,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          560,
+          290,
+          708,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_163": {
+    "timestamp": 6.792,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          562,
+          290,
+          710,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_164": {
+    "timestamp": 6.833,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          564,
+          290,
+          712,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_165": {
+    "timestamp": 6.875,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          568,
+          290,
+          714,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_166": {
+    "timestamp": 6.917,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          570,
+          290,
+          716,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_167": {
+    "timestamp": 6.958,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          572,
+          290,
+          718,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_168": {
+    "timestamp": 7.0,
+    "detections": [
+      {
+        "type": "vision",
+        "label": "unsafe_object",
+        "confidence": 0.94,
+        "bbox": [
+          574,
+          290,
+          722,
+          336
+        ]
+      },
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_169": {
+    "timestamp": 7.042,
+    "detections": [
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_170": {
+    "timestamp": 7.083,
+    "detections": [
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_171": {
+    "timestamp": 7.125,
+    "detections": [
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_172": {
+    "timestamp": 7.167,
+    "detections": [
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_173": {
+    "timestamp": 7.208,
+    "detections": [
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_174": {
+    "timestamp": 7.25,
+    "detections": [
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_175": {
+    "timestamp": 7.292,
+    "detections": [
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_176": {
+    "timestamp": 7.333,
+    "detections": [
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_177": {
+    "timestamp": 7.375,
+    "detections": [
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_178": {
+    "timestamp": 7.417,
+    "detections": [
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_179": {
+    "timestamp": 7.458,
+    "detections": [
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  },
+  "frame_180": {
+    "timestamp": 7.5,
+    "detections": [
+      {
+        "type": "text",
+        "label": "abusive_transcript",
+        "confidence": 0.99,
+        "text": "fuck you asshole",
+        "matches": [
+          "fuck"
+        ]
+      }
+    ]
+  }
+}
